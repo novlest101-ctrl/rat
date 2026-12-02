@@ -1,5 +1,9 @@
-requests==2.31.0
-keyboard==0.99.0
-pyautogui==0.9.54
-Pillow==10.0.0
-pyTelegramBotAPI==4.15.0
+python-telegram-bot==20.7
+requests>=2.31.0
+pyautogui>=0.9.54
+Pillow>=10.0.0
+keyboard>=0.13.5
+pynput>=1.7.6
+psutil>=5.9.6
+pywifi>=1.0.6
+scapy>=2.5.0
